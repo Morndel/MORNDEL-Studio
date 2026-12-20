@@ -1,0 +1,30 @@
+{
+  "name": "morndel",
+  "version": "12.2.1",
+  "private": true,
+  "type": "module",
+  "description": "MORNDEL \u2014 The Calm, Private Personal OS You Own. Zero-cloud, offline-first PWA for Time, Money, Mind, and Sound in 45 languages.",
+  "homepage": "https://morndel.netlify.app",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "verify": "node scripts/verify-netlify-build.mjs",
+    "check": "npm run verify",
+    "build:gh-pages": "node scripts/prepare-gh-pages.mjs"
+  },
+  "keywords": [
+    "personal-os",
+    "offline-first",
+    "pwa",
+    "privacy-first",
+    "local-first",
+    "calm-tech",
+    "accessibility",
+    "wcag-2-2",
+    "aes-256-gcm",
+    "zero-tracking"
+  ]
+}
